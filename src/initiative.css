@@ -1,0 +1,52 @@
+/* Grundlayout */
+.page { font-family: Arial, sans-serif; background: #f7f7f7; color: #222; }
+.header { background: #b40000; color: white; padding: 16px 0; }
+.header-inner { max-width: 1100px; margin: auto; display: flex; justify-content: space-between; align-items: center; padding: 0 20px; }
+.header-left { display: flex; gap: 16px; align-items: center; }
+.header-icon { width: 48px; height: 48px; background: rgba(255,255,255,0.2); border-radius: 8px; display: flex; font-size: 24px; justify-content: center; align-items: center; }
+.nav { display: flex; gap: 20px; }
+.nav a { color: white; text-decoration: none; font-weight: bold; }
+.nav-btn { background: white; color: #b40000 !important; padding: 8px 14px; border-radius: 6px; }
+
+
+/* HERO */
+.content { max-width: 1100px; margin: auto; padding: 20px; }
+.hero { display: flex; flex-wrap: wrap; gap: 30px; margin: 40px 0; }
+.hero-title { font-size: 32px; font-weight: bold; line-height: 1.3; }
+.red { color: #c00000; }
+.hero-text { margin: 12px 0; font-size: 18px; }
+.button-row { display: flex; gap: 12px; margin-top: 12px; flex-wrap: wrap; }
+.btn-red { background: #b40000; color: white; padding: 10px 16px; border-radius: 6px; text-decoration: none; }
+.btn-green { background: #0a8a0a; color: white; padding: 10px 16px; border-radius: 6px; text-decoration: none; }
+.btn-outline { padding: 10px 16px; border: 1px solid #999; border-radius: 6px; background: white; cursor: pointer; }
+.info-text { margin-top: 10px; font-size: 13px; color: #666; }
+
+
+.download-box { background: white; padding: 20px; border-radius: 12px; width: 100%; max-width: 380px; box-shadow: 0 0 10px rgba(0,0,0,0.1); }
+.small-info { font-size: 12px; color: #666; margin-top: 10px; }
+
+
+/* SECTION */
+.section { margin: 40px 0; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; }
+.card { background: white; padding: 16px; border-radius: 10px; box-shadow: 0 0 10px rgba(0,0,0,0.05); }
+
+
+.benefits { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 12px; }
+.benefits li { background: white; padding: 14px; border-radius: 8px; box-shadow: 0 0 8px rgba(0,0,0,0.05); }
+
+
+.sign-box { background: white; padding: 20px; border-radius: 12px; box-shadow: 0 0 10px rgba(0,0,0,0.08); }
+.steps { margin-top: 10px; }
+.steps li { margin: 8px 0; }
+
+
+/* FAQ */
+.faq { background: white; padding: 14px; border-radius: 8px; box-shadow: 0 0 8px rgba(0,0,0,0.05); }
+.faq summary { font-weight: bold; cursor: pointer; }
+.faq p { margin-top: 8px; }
+
+
+/* Footer */
+.footer { text-align: center; padding: 30px 0; color: #555; }
+.footer a { color: #b40000; text-decoration: none; font-weight: bold; }
